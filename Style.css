@@ -1,0 +1,67 @@
+body {
+  font-family: sans-serif;
+  background: #fdf6e3;
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.farm {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.plot {
+  width: 100px;
+  height: 100px;
+  background: #d2b48c;
+  border: 2px solid #8b5a2b;
+  position: relative;
+}
+
+.plot[data-stage="1"]::after {
+  content: "🌱";
+  font-size: 24px;
+  position: absolute;
+  top: 35px;
+  left: 35px;
+}
+
+.plot[data-stage="2"]::after {
+  content: "🌾";
+  font-size: 24px;
+  position: absolute;
+  top: 35px;
+  left: 35px;
+}
+
+.plot.for-sale {
+  background: #eee;
+  border: 2px dashed #aaa;
+}
+.plot.for-sale::after {
+  content: "FOR SALE";
+  font-size: 14px;
+  color: #555;
+  position: absolute;
+  top: 40px;
+  left: 20px;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+.store {
+  margin-top: 20px;
+  font-size: 14px;
+}
