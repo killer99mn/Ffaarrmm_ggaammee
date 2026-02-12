@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>بازی مزرعه</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <span>🪙 پول: <span id="coins">500</span></span>
+    <span>🎯 هدف: 1000</span>
+    <span>🧱 زمین‌ها: <span id="plots">2</span>/5</span>
+    <span>💧 آب: <span id="water">10</span></span>
+    <span>💸 مالیات: هر 60 ثانیه</span>
+    <span>🌗 <span id="daytime">روز</span></span>
+  </div>
+
+  <div class="farm" id="farm">
+    <!-- زمین‌ها با جاوااسکریپت ساخته می‌شن -->
+  </div>
+
+  <div class="controls">
+    <button onclick="plant()">کاشت</button>
+    <button onclick="harvest()">برداشت</button>
+    <button onclick="buyPlot()">خرید زمین</button>
+    <button onclick="buyWater()">خرید آب</button>
+    <button onclick="addAnimal()">خرید حیوان</button>
+  </div>
+
+  <div class="store">
+    <p>🐄 گاو: تولید شیر | 🐔 مرغ: تولید تخم‌مرغ</p>
+    <p>فروشگاه بذر و ابزار در نسخه بعدی اضافه می‌شه</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
